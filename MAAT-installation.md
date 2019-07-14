@@ -1,5 +1,3 @@
-### MAAT installation ###
-
 MAAT installation is simple with the following few easy steps. This guide assumes that you have R and Rstudio installed on your system. Rstudio is used just for unit testing. On a cluster where Rstudio is not installed the unit_testing.R scripts could be run from the command line using to see if any error messages are generated.  
 
 *All bash commands below are run from within the highest level maat source code directory*
